@@ -1,0 +1,12 @@
+Site do PilotLog (GitHub Pages), feito em HTML e CSS puros, sem cookies.
+
+index.html        página inicial
+privacidade.html  política de privacidade (link exigido pelo Google Play)
+apagar-dados.html como apagar os dados (link exigido pelo Google Play)
+app-ads.txt       linha do AdMob; preencher na publicação
+estilo.css        visual, claro ou escuro conforme o aparelho
+logo.svg          marca, igual ao ícone do app
+fontes/           letra Barlow, licença OFL em fontes/barlow_license.txt
+
+Ao mudar o que o app guarda ou envia, atualize privacidade.html e a data dela.
+Na publicação: trocar "Em breve no Google Play" pelo botão com o link da loja.

@@ -1,0 +1,22 @@
+<!-- Marca do PilotLog: um "P" em que a curva é o mostrador de um painel de moto.
+     Mesmo desenho de android/app/src/main/res/drawable/ic_marca.xml, recortado
+     no miolo (60 x 60) e com o fundo grafite do ícone do app. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 60 60" role="img" aria-label="PilotLog">
+  <!-- Fundo grafite, mais claro em cima, com cantos arredondados. -->
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B2B2B"/>
+      <stop offset="1" stop-color="#0D0D0D"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="60" height="60" rx="14" fill="url(#fundo)"/>
+  <!-- Haste do "P". -->
+  <path fill="#FFFFFF" d="M33,48 L41,48 L41,73 L33,79 Z"/>
+  <!-- Mostrador, aberto onde entra a faixa laranja. -->
+  <path fill="none" stroke="#FFFFFF" stroke-width="8" d="M72.47,52.35 A18,18 0 1,1 65.07,33.08"/>
+  <!-- Faixa de giro alto. -->
+  <path fill="none" stroke="#FF6B1A" stroke-width="8" d="M67.04,34.62 A18,18 0 0,1 72.90,49.88"/>
+  <!-- Ponteiro e eixo. -->
+  <path fill="#FF6B1A" d="M64.29,39.64 L56.74,49.93 L53.26,46.07 Z"/>
+  <circle fill="#FF6B1A" cx="55" cy="48" r="3.6"/>
+</svg>

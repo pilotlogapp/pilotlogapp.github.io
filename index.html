@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- Página inicial do site do PilotLog: o que o app faz e onde baixar. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <!-- Ocupa a largura do celular, sem zoom estranho. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PilotLog: manutenção e custo por km da sua moto</title>
+  <meta name="description" content="App gratuito para Android que avisa as trocas da moto, calcula o custo por km e lembra IPVA, seguro e CNH.">
+  <!-- Cor da barra do navegador no celular, igual ao topo. -->
+  <meta name="theme-color" content="#1a1a1a">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <!-- Topo com a marca e os links das outras páginas. -->
+  <header class="topo">
+    <div class="miolo">
+      <a class="marca" href="./"><img src="logo.svg" alt=""><span>PilotLog</span></a>
+      <nav>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="apagar-dados.html">Apagar dados</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Abertura: nome, frase principal e o botão da loja. -->
+    <section class="abertura">
+      <div class="miolo">
+        <img src="logo.svg" alt="">
+        <h1>Sua moto, <span class="destaque">sempre em dia</span></h1>
+        <p>Manutenção, gastos e documentos da moto em um só lugar, com aviso antes de vencer.</p>
+        <!-- Troque pelo botão da loja quando o app for publicado:
+             <a class="botao" href="https://play.google.com/store/apps/details?id=IDENTIFICADOR">Baixar no Google Play</a> -->
+        <span class="em-breve">Em breve no Google Play</span>
+      </div>
+    </section>
+
+    <div class="miolo">
+      <!-- As quatro funções principais, os mesmos temas da apresentação do app. -->
+      <section class="funcoes" aria-label="O que o app faz">
+        <article class="funcao">
+          <!-- Ícone de chave inglesa. -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+          <h2>Manutenção</h2>
+          <p>Veja quanto falta para cada troca, pelo km e pelo tempo: óleo, pneus, relação, freios e o que mais você quiser.</p>
+        </article>
+        <article class="funcao">
+          <!-- Ícone de gráfico de colunas. -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20h4V10H4v10zm6 0h4V4h-4v16zm6 0h4v-7h-4v7z"/></svg>
+          <h2>Custo por km</h2>
+          <p>Registre abastecimentos e gastos. O app calcula o custo por km, o consumo e quanto você deve gastar nos próximos meses.</p>
+        </article>
+        <article class="funcao">
+          <!-- Ícone de sino. -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6V11c0-3.1-1.6-5.6-4.5-6.3V4c0-.8-.7-1.5-1.5-1.5S10.5 3.2 10.5 4v.7C7.6 5.4 6 7.9 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+          <h2>Avisos</h2>
+          <p>Trocas, IPVA, seguro, licenciamento, CNH e garantias: o celular avisa com a antecedência que você escolher.</p>
+        </article>
+        <article class="funcao">
+          <!-- Ícone de nuvem. -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 10c-.7-3.4-3.7-6-7.4-6-2.9 0-5.4 1.6-6.7 4C2.3 8.4 0 10.9 0 14c0 3.3 2.7 6 6 6h13c2.8 0 5-2.2 5-5 0-2.6-2.1-4.8-4.6-5z"/></svg>
+          <h2>Seus dados com você</h2>
+          <p>Use sem criar conta ou entre com o Google: tudo fica salvo no seu próprio Drive, mesmo se você trocar de celular.</p>
+        </article>
+      </section>
+
+      <!-- Outras vantagens, em lista curta. -->
+      <section>
+        <h2>E mais</h2>
+        <ul class="lista-check">
+          <li>Garagem com várias motos, cada uma com seus gastos.</li>
+          <li>Relatório em PDF da moto e dos gastos, para guardar ou mostrar na venda.</li>
+          <li>Widget na tela inicial com a próxima troca.</li>
+          <li>Temas claro, escuro e AMOLED, com a cor da sua moto.</li>
+          <li>Gratuito, com um anúncio discreto em duas telas.</li>
+        </ul>
+      </section>
+
+      <!-- Contato público do app. -->
+      <section>
+        <h2>Fale com a gente</h2>
+        <p>Sugestões, dúvidas ou problemas: <a href="mailto:suporte.pilotlog@gmail.com">suporte.pilotlog@gmail.com</a>. Dentro do app, use Configurações &gt; Enviar sugestão ou problema.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Rodapé com os links obrigatórios. -->
+  <footer class="rodape">
+    <div class="miolo">
+      <nav>
+        <a href="privacidade.html">Política de privacidade</a>
+        <a href="apagar-dados.html">Como apagar seus dados</a>
+        <a href="mailto:suporte.pilotlog@gmail.com">Contato</a>
+      </nav>
+      PilotLog · app para Android
+    </div>
+  </footer>
+</body>
+</html>

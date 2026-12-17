@@ -1,0 +1,275 @@
+/* Visual do site do PilotLog: o mesmo do app, com o painel grafite, o laranja
+   da marca e a letra Barlow. Claro ou escuro conforme o celular da pessoa. */
+
+/* Letras do app (licença em fontes/barlow_license.txt). */
+@font-face {
+  font-family: "Barlow";
+  src: url("fontes/barlow-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("fontes/barlow-semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("fontes/barlowcondensed-semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* Cores em um lugar só. O laranja escuro é o da marca com contraste suficiente
+   para texto sobre fundo claro. */
+:root {
+  --laranja: #ff6b1a;
+  --laranja-texto: #b8470b;
+  --painel: #1a1a1a;
+  --painel-texto: #f2f2f2;
+  --fundo: #f6f6f4;
+  --cartao: #ffffff;
+  --texto: #1c1c1c;
+  --texto-suave: #555555;
+  --borda: #e0e0dc;
+  color-scheme: light dark;
+}
+
+/* Celular no tema escuro: o site acompanha. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --laranja-texto: #ff8a4c;
+    --fundo: #0e0e0e;
+    --cartao: #181818;
+    --texto: #ececec;
+    --texto-suave: #b0b0b0;
+    --borda: #2c2c2c;
+  }
+}
+
+/* Base: medidas que não dependem do tamanho da letra escolhido. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Barlow", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--fundo);
+}
+a {
+  color: var(--laranja-texto);
+}
+h1,
+h2,
+h3 {
+  font-family: "Barlow Condensed", "Barlow", sans-serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+/* Largura máxima do texto, centralizado. */
+.miolo {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Barra do topo, escura como o painel do app. */
+.topo {
+  background: var(--painel);
+  color: var(--painel-texto);
+}
+.topo .miolo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.topo a {
+  color: var(--painel-texto);
+  text-decoration: none;
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+.marca img {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+.topo nav {
+  margin-left: auto;
+  display: flex;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+.topo nav a:hover,
+.topo nav a[aria-current="page"] {
+  color: var(--laranja);
+}
+
+/* Abertura da página inicial, continuação do topo escuro. */
+.abertura {
+  background: var(--painel);
+  color: var(--painel-texto);
+  padding: 2.5rem 0 3.5rem;
+  text-align: center;
+}
+.abertura img {
+  width: 6rem;
+  height: 6rem;
+}
+.abertura h1 {
+  font-size: 2.6rem;
+  margin: 1rem 0 0.5rem;
+}
+.abertura p {
+  font-size: 1.2rem;
+  color: #cfcfcf;
+  margin: 0 auto 1.75rem;
+  max-width: 32rem;
+}
+.destaque {
+  color: var(--laranja);
+}
+
+/* Botão da loja e aviso enquanto o app não está publicado. */
+.botao {
+  display: inline-block;
+  background: var(--laranja);
+  color: #1a1a1a;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+}
+.em-breve {
+  display: inline-block;
+  border: 1px solid #4a4a4a;
+  color: #cfcfcf;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+/* Cartões das funções, em grade que se ajusta à largura. */
+.funcoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 2.5rem 0;
+}
+.funcao {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+.funcao h2 {
+  font-size: 1.35rem;
+  margin: 0.5rem 0 0.25rem;
+}
+.funcao p {
+  margin: 0;
+  color: var(--texto-suave);
+}
+.funcao svg {
+  width: 2rem;
+  height: 2rem;
+  color: var(--laranja-texto);
+}
+
+/* Lista simples de vantagens. */
+.lista-check {
+  list-style: none;
+  padding: 0;
+}
+.lista-check li {
+  padding-left: 1.75rem;
+  position: relative;
+  margin: 0.4rem 0;
+}
+.lista-check li::before {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  top: 0.55rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--laranja);
+}
+
+/* Páginas de texto: política e exclusão de dados. */
+.texto {
+  /* Só em cima e embaixo: as laterais vêm de .miolo. */
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+.texto h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.25rem;
+}
+.texto h2 {
+  font-size: 1.5rem;
+  margin-top: 2.2rem;
+}
+.data {
+  color: var(--texto-suave);
+  margin-top: 0;
+}
+.quadro {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-left: 4px solid var(--laranja);
+  border-radius: 0.5rem;
+  padding: 0.9rem 1.1rem;
+}
+.texto ol li,
+.texto ul li {
+  margin: 0.35rem 0;
+}
+
+/* Rodapé. */
+.rodape {
+  border-top: 1px solid var(--borda);
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  padding: 1.5rem 0 2.5rem;
+}
+.rodape nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Telas estreitas: menu do topo menor, título menor. */
+@media (max-width: 30rem) {
+  .marca {
+    font-size: 1.3rem;
+  }
+  .topo nav {
+    gap: 0.7rem;
+    font-size: 0.85rem;
+  }
+  .abertura h1 {
+    font-size: 2.1rem;
+  }
+}
+
+/* Celular muito estreito: o nome sai do topo para caber o menu. */
+@media (max-width: 21rem) {
+  .marca span {
+    display: none;
+  }
+}
